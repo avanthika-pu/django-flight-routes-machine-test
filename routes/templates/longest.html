@@ -1,0 +1,10 @@
+<h2>Longest Duration Node</h2>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Find</button>
+</form>
+
+{% if result %}
+<p>Longest Route: {{ result }}</p>
+{% endif %}
